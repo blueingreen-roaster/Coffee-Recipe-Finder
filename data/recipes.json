@@ -1,0 +1,2511 @@
+[
+  {
+    "id": 1,
+    "tool": "MÁY",
+    "preference": "LIGHT / FRUITY",
+    "coffee": {
+      "name": "BBB",
+      "origin": "Vietnam",
+      "notes": [
+        "Light Roast",
+        "Fruity",
+        "Bright"
+      ]
+    },
+    "baseSpecs": {
+      "temperature": 94,
+      "grind": "Fine",
+      "waterPPM": "55-60"
+    },
+    "recipes": [
+      {
+        "type": "espresso",
+        "label": "Espresso",
+        "subtitle": "Uống thẳng",
+        "specs": {
+          "ratio": "1:2.5 / 1:3",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 36
+        }
+      },
+      {
+        "type": "milk_beverage",
+        "label": "Milk Beverage",
+        "subtitle": "Cappuccino / Latte",
+        "specs": {
+          "ratio": "1:1.5",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 23,
+          "milkRatio": "1 Coffee : 4-5 Milk"
+        }
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 2,
+    "tool": "MÁY",
+    "preference": "LIGHT / FRUITY",
+    "coffee": {
+      "name": "OVER CUCKOO NEST",
+      "origin": "Vietnam",
+      "notes": [
+        "Light Roast",
+        "Fruity",
+        "Bright"
+      ]
+    },
+    "baseSpecs": {
+      "temperature": 94,
+      "grind": "Fine",
+      "waterPPM": "55-60"
+    },
+    "recipes": [
+      {
+        "type": "espresso",
+        "label": "Espresso",
+        "subtitle": "Uống thẳng",
+        "specs": {
+          "ratio": "1:2.5 / 1:3",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 36
+        }
+      },
+      {
+        "type": "milk_beverage",
+        "label": "Milk Beverage",
+        "subtitle": "Cappuccino / Latte",
+        "specs": {
+          "ratio": "1:1.5",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 23,
+          "milkRatio": "1 Coffee : 4-5 Milk"
+        }
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 3,
+    "tool": "MÁY",
+    "preference": "LIGHT / FRUITY",
+    "coffee": {
+      "name": "ETHIOPIA SHAKISO",
+      "origin": "Ethiopia",
+      "notes": [
+        "Fruity",
+        "Floral",
+        "Bright Acidity"
+      ]
+    },
+    "baseSpecs": {
+      "temperature": 94,
+      "grind": "Fine",
+      "waterPPM": "55-60"
+    },
+    "recipes": [
+      {
+        "type": "espresso",
+        "label": "Espresso",
+        "subtitle": "Uống thẳng",
+        "specs": {
+          "ratio": "1:2",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 30
+        }
+      },
+      {
+        "type": "milk_beverage",
+        "label": "Milk Beverage",
+        "subtitle": "Cappuccino / Latte",
+        "specs": {
+          "ratio": "1:1.5",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 23,
+          "milkRatio": "1 Coffee : 4-5 Milk"
+        }
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 4,
+    "tool": "MÁY",
+    "preference": "LIGHT / FRUITY",
+    "coffee": {
+      "name": "SINGLE ORIGIN",
+      "origin": "Various",
+      "notes": [
+        "Light Roast",
+        "Fruity",
+        "Bright"
+      ]
+    },
+    "baseSpecs": {
+      "temperature": 94,
+      "grind": "Fine",
+      "waterPPM": "55-60"
+    },
+    "recipes": [
+      {
+        "type": "espresso",
+        "label": "Espresso",
+        "subtitle": "Uống thẳng",
+        "specs": {
+          "ratio": "1:2.5 / 1:3",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 36
+        }
+      },
+      {
+        "type": "milk_beverage",
+        "label": "Milk Beverage",
+        "subtitle": "Cappuccino / Latte",
+        "specs": {
+          "ratio": "1:1.5",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 23,
+          "milkRatio": "1 Coffee : 4-5 Milk"
+        }
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 5,
+    "tool": "MÁY",
+    "preference": "BALANCE",
+    "coffee": {
+      "name": "FRUITY BLEND",
+      "origin": "Vietnam",
+      "notes": [
+        "Balance",
+        "Sweet",
+        "Smooth"
+      ]
+    },
+    "baseSpecs": {
+      "temperature": 94,
+      "grind": "Fine",
+      "waterPPM": "55-60"
+    },
+    "recipes": [
+      {
+        "type": "espresso",
+        "label": "Espresso",
+        "subtitle": "Uống thẳng",
+        "specs": {
+          "ratio": "1:2",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 30
+        }
+      },
+      {
+        "type": "milk_beverage",
+        "label": "Milk Beverage",
+        "subtitle": "Cappuccino / Latte",
+        "specs": {
+          "ratio": "1:1.5",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 23,
+          "milkRatio": "1 Coffee : 4-5 Milk"
+        }
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 6,
+    "tool": "MÁY",
+    "preference": "BALANCE",
+    "coffee": {
+      "name": "ETHIOPIA YIRGACHEFFE G2",
+      "origin": "Ethiopia",
+      "notes": [
+        "Balance",
+        "Floral",
+        "Citrus"
+      ]
+    },
+    "baseSpecs": {
+      "temperature": 94,
+      "grind": "Fine",
+      "waterPPM": "55-60"
+    },
+    "recipes": [
+      {
+        "type": "espresso",
+        "label": "Espresso",
+        "subtitle": "Uống thẳng",
+        "specs": {
+          "ratio": "1:2",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 30
+        }
+      },
+      {
+        "type": "milk_beverage",
+        "label": "Milk Beverage",
+        "subtitle": "Cappuccino / Latte",
+        "specs": {
+          "ratio": "1:1.5",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 23,
+          "milkRatio": "1 Coffee : 4-5 Milk"
+        }
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 7,
+    "tool": "MÁY",
+    "preference": "BALANCE",
+    "coffee": {
+      "name": "LÂM ĐỒNG ARABICA",
+      "origin": "Vietnam",
+      "notes": [
+        "Chocolate",
+        "Nutty",
+        "Sweet"
+      ]
+    },
+    "baseSpecs": {
+      "temperature": 94,
+      "grind": "Fine",
+      "waterPPM": "55-60"
+    },
+    "recipes": [
+      {
+        "type": "espresso",
+        "label": "Espresso",
+        "subtitle": "Uống thẳng",
+        "specs": {
+          "ratio": "1:2",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 30
+        }
+      },
+      {
+        "type": "milk_beverage",
+        "label": "Milk Beverage",
+        "subtitle": "Cappuccino / Latte",
+        "specs": {
+          "ratio": "1:1.5",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 23,
+          "milkRatio": "1 Coffee : 4-5 Milk"
+        }
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 8,
+    "tool": "MÁY",
+    "preference": "BALANCE",
+    "coffee": {
+      "name": "COLOMBIA SUPREMO",
+      "origin": "Colombia",
+      "notes": [
+        "Caramel",
+        "Balanced",
+        "Smooth"
+      ]
+    },
+    "baseSpecs": {
+      "temperature": 94,
+      "grind": "Fine",
+      "waterPPM": "55-60"
+    },
+    "recipes": [
+      {
+        "type": "espresso",
+        "label": "Espresso",
+        "subtitle": "Uống thẳng",
+        "specs": {
+          "ratio": "1:2",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 30
+        }
+      },
+      {
+        "type": "milk_beverage",
+        "label": "Milk Beverage",
+        "subtitle": "Cappuccino / Latte",
+        "specs": {
+          "ratio": "1:1.5",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 23,
+          "milkRatio": "1 Coffee : 4-5 Milk"
+        }
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 9,
+    "tool": "MÁY",
+    "preference": "BALANCE",
+    "coffee": {
+      "name": "PERU G1",
+      "origin": "Peru",
+      "notes": [
+        "Balanced",
+        "Sweet",
+        "Clean"
+      ]
+    },
+    "baseSpecs": {
+      "temperature": 94,
+      "grind": "Fine",
+      "waterPPM": "55-60"
+    },
+    "recipes": [
+      {
+        "type": "espresso",
+        "label": "Espresso",
+        "subtitle": "Uống thẳng",
+        "specs": {
+          "ratio": "1:2",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 30
+        }
+      },
+      {
+        "type": "milk_beverage",
+        "label": "Milk Beverage",
+        "subtitle": "Cappuccino / Latte",
+        "specs": {
+          "ratio": "1:1.5",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 23,
+          "milkRatio": "1 Coffee : 4-5 Milk"
+        }
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 10,
+    "tool": "MÁY",
+    "preference": "BALANCE",
+    "coffee": {
+      "name": "BRAZIL",
+      "origin": "Brazil",
+      "notes": [
+        "Nutty",
+        "Chocolate",
+        "Smooth Body"
+      ]
+    },
+    "baseSpecs": {
+      "temperature": 94,
+      "grind": "Fine",
+      "waterPPM": "55-60"
+    },
+    "recipes": [
+      {
+        "type": "espresso",
+        "label": "Espresso",
+        "subtitle": "Uống thẳng",
+        "specs": {
+          "ratio": "1:2",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 30
+        }
+      },
+      {
+        "type": "milk_beverage",
+        "label": "Milk Beverage",
+        "subtitle": "Cappuccino / Latte",
+        "specs": {
+          "ratio": "1:1.5",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 23,
+          "milkRatio": "1 Coffee : 4-5 Milk"
+        }
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 11,
+    "tool": "MÁY",
+    "preference": "BALANCE",
+    "coffee": {
+      "name": "BIRDY'S TALK",
+      "origin": "Vietnam",
+      "notes": [
+        "Balanced",
+        "Sweet",
+        "Smooth"
+      ]
+    },
+    "baseSpecs": {
+      "temperature": 94,
+      "grind": "Fine",
+      "waterPPM": "55-60"
+    },
+    "recipes": [
+      {
+        "type": "espresso",
+        "label": "Espresso",
+        "subtitle": "Uống thẳng",
+        "specs": {
+          "ratio": "1:2",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 30
+        }
+      },
+      {
+        "type": "milk_beverage",
+        "label": "Milk Beverage",
+        "subtitle": "Cappuccino / Latte",
+        "specs": {
+          "ratio": "1:1.5",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 23,
+          "milkRatio": "1 Coffee : 4-5 Milk"
+        }
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 12,
+    "tool": "MÁY",
+    "preference": "STRONG",
+    "coffee": {
+      "name": "CROISSANT BLEND",
+      "origin": "Vietnam",
+      "notes": [
+        "Bold",
+        "Dark Chocolate",
+        "Heavy Body"
+      ]
+    },
+    "baseSpecs": {
+      "temperature": 94,
+      "grind": "Fine",
+      "waterPPM": "55-60"
+    },
+    "recipes": [
+      {
+        "type": "espresso",
+        "label": "Espresso",
+        "subtitle": "Uống thẳng",
+        "specs": {
+          "ratio": "1:2",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 30
+        }
+      },
+      {
+        "type": "milk_beverage",
+        "label": "Milk Beverage",
+        "subtitle": "Cappuccino / Latte",
+        "specs": {
+          "ratio": "1:1.5",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 23,
+          "milkRatio": "1 Coffee : 4-5 Milk"
+        }
+      },
+      {
+        "type": "vietnamese_milk_coffee",
+        "label": "Vietnamese Milk Coffee",
+        "subtitle": "Cà phê sữa truyền thống",
+        "specs": {
+          "ratio": "1:2.5",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 33,
+          "milkRatio": "1 Coffee : 2 Condensed Milk"
+        }
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 13,
+    "tool": "MÁY",
+    "preference": "STRONG",
+    "coffee": {
+      "name": "DEEP BLUE BLEND",
+      "origin": "Vietnam",
+      "notes": [
+        "Bold",
+        "Dark Chocolate",
+        "Intense"
+      ]
+    },
+    "baseSpecs": {
+      "temperature": 94,
+      "grind": "Fine",
+      "waterPPM": "55-60"
+    },
+    "recipes": [
+      {
+        "type": "espresso",
+        "label": "Espresso",
+        "subtitle": "Uống thẳng",
+        "specs": {
+          "ratio": "1:2",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 30
+        }
+      },
+      {
+        "type": "milk_beverage",
+        "label": "Milk Beverage",
+        "subtitle": "Cappuccino / Latte",
+        "specs": {
+          "ratio": "1:1.5",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 23,
+          "milkRatio": "1 Coffee : 4-5 Milk"
+        }
+      },
+      {
+        "type": "vietnamese_milk_coffee",
+        "label": "Vietnamese Milk Coffee",
+        "subtitle": "Cà phê sữa truyền thống",
+        "specs": {
+          "ratio": "1:2.5",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 33,
+          "milkRatio": "1 Coffee : 2 Condensed Milk"
+        }
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 14,
+    "tool": "MÁY",
+    "preference": "STRONG",
+    "coffee": {
+      "name": "SAIGON 1980S",
+      "origin": "Vietnam",
+      "notes": [
+        "Bold",
+        "Roasty",
+        "Classic Vietnamese"
+      ]
+    },
+    "baseSpecs": {
+      "temperature": 94,
+      "grind": "Fine",
+      "waterPPM": "55-60"
+    },
+    "recipes": [
+      {
+        "type": "espresso",
+        "label": "Espresso",
+        "subtitle": "Uống thẳng",
+        "specs": {
+          "ratio": "1:2",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 30
+        }
+      },
+      {
+        "type": "milk_beverage",
+        "label": "Milk Beverage",
+        "subtitle": "Cappuccino / Latte",
+        "specs": {
+          "ratio": "1:1.5",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 23,
+          "milkRatio": "1 Coffee : 4-5 Milk"
+        }
+      },
+      {
+        "type": "vietnamese_milk_coffee",
+        "label": "Vietnamese Milk Coffee",
+        "subtitle": "Cà phê sữa truyền thống",
+        "specs": {
+          "ratio": "1:2.5",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 33,
+          "milkRatio": "1 Coffee : 2 Condensed Milk"
+        }
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 15,
+    "tool": "MÁY",
+    "preference": "STRONG",
+    "coffee": {
+      "name": "ROBUSTA HONEY",
+      "origin": "Vietnam",
+      "notes": [
+        "Strong",
+        "Honey",
+        "Heavy Body"
+      ]
+    },
+    "baseSpecs": {
+      "temperature": 94,
+      "grind": "Fine",
+      "waterPPM": "55-60"
+    },
+    "recipes": [
+      {
+        "type": "espresso",
+        "label": "Espresso",
+        "subtitle": "Uống thẳng",
+        "specs": {
+          "ratio": "1:2",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 30
+        }
+      },
+      {
+        "type": "milk_beverage",
+        "label": "Milk Beverage",
+        "subtitle": "Cappuccino / Latte",
+        "specs": {
+          "ratio": "1:1.5",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 23,
+          "milkRatio": "1 Coffee : 4-5 Milk"
+        }
+      },
+      {
+        "type": "vietnamese_milk_coffee",
+        "label": "Vietnamese Milk Coffee",
+        "subtitle": "Cà phê sữa truyền thống",
+        "specs": {
+          "ratio": "1:2.5",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 33,
+          "milkRatio": "1 Coffee : 2 Condensed Milk"
+        }
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 16,
+    "tool": "MÁY",
+    "preference": "STRONG",
+    "coffee": {
+      "name": "ROBUSTA 82",
+      "origin": "Vietnam",
+      "notes": [
+        "Strong",
+        "Bitter",
+        "Bold"
+      ]
+    },
+    "baseSpecs": {
+      "temperature": 94,
+      "grind": "Fine",
+      "waterPPM": "55-60"
+    },
+    "recipes": [
+      {
+        "type": "espresso",
+        "label": "Espresso",
+        "subtitle": "Uống thẳng",
+        "specs": {
+          "ratio": "1:2",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 30
+        }
+      },
+      {
+        "type": "milk_beverage",
+        "label": "Milk Beverage",
+        "subtitle": "Cappuccino / Latte",
+        "specs": {
+          "ratio": "1:1.5",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 23,
+          "milkRatio": "1 Coffee : 4-5 Milk"
+        }
+      },
+      {
+        "type": "vietnamese_milk_coffee",
+        "label": "Vietnamese Milk Coffee",
+        "subtitle": "Cà phê sữa truyền thống",
+        "specs": {
+          "ratio": "1:2.5",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 33,
+          "milkRatio": "1 Coffee : 2 Condensed Milk"
+        }
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 17,
+    "tool": "MÁY",
+    "preference": "STRONG",
+    "coffee": {
+      "name": "ROBUSTA TR",
+      "origin": "Vietnam",
+      "notes": [
+        "Strong",
+        "Intense",
+        "Dark Roast"
+      ]
+    },
+    "baseSpecs": {
+      "temperature": 94,
+      "grind": "Fine",
+      "waterPPM": "55-60"
+    },
+    "recipes": [
+      {
+        "type": "espresso",
+        "label": "Espresso",
+        "subtitle": "Uống thẳng",
+        "specs": {
+          "ratio": "1:2",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 30
+        }
+      },
+      {
+        "type": "milk_beverage",
+        "label": "Milk Beverage",
+        "subtitle": "Cappuccino / Latte",
+        "specs": {
+          "ratio": "1:1.5",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 23,
+          "milkRatio": "1 Coffee : 4-5 Milk"
+        }
+      },
+      {
+        "type": "vietnamese_milk_coffee",
+        "label": "Vietnamese Milk Coffee",
+        "subtitle": "Cà phê sữa truyền thống",
+        "specs": {
+          "ratio": "1:2.5",
+          "temperature": 94,
+          "grind": "Fine",
+          "waterPPM": "55-60",
+          "brewTimeSec": 33,
+          "milkRatio": "1 Coffee : 2 Condensed Milk"
+        }
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 18,
+    "tool": "PHIN",
+    "preference": "LIGHT / FRUITY",
+    "coffee": {
+      "name": "FRUITY BLEND",
+      "origin": "Vietnam",
+      "notes": [
+        "Fruity",
+        "Light",
+        "Clean"
+      ]
+    },
+    "brewSpecs": {
+      "ratio": "1:5",
+      "dose": "25g",
+      "water": "125g",
+      "temperature": 96,
+      "grind": "Medium",
+      "waterPPM": "55-60",
+      "brewTime": "4:30-5:00 min"
+    },
+    "brewSteps": [
+      {
+        "name": "Bloom",
+        "water": "50g",
+        "start": 0,
+        "end": 60
+      },
+      {
+        "name": "Pour 1",
+        "water": "50g",
+        "start": 60,
+        "end": 120
+      },
+      {
+        "name": "Pour 2",
+        "water": "25g",
+        "start": 120,
+        "end": 180
+      },
+      {
+        "name": "Drain",
+        "start": 180,
+        "end": 300
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 19,
+    "tool": "PHIN",
+    "preference": "LIGHT / FRUITY",
+    "coffee": {
+      "name": "ETHIOPIA SHAKISO",
+      "origin": "Ethiopia",
+      "notes": [
+        "Fruity",
+        "Floral",
+        "Bright Acidity"
+      ]
+    },
+    "brewSpecs": {
+      "ratio": "1:5",
+      "dose": "25g",
+      "water": "125g",
+      "temperature": 96,
+      "grind": "Medium",
+      "waterPPM": "55-60",
+      "brewTime": "4:30-5:00 min"
+    },
+    "brewSteps": [
+      {
+        "name": "Bloom",
+        "water": "50g",
+        "start": 0,
+        "end": 60
+      },
+      {
+        "name": "Pour 1",
+        "water": "50g",
+        "start": 60,
+        "end": 120
+      },
+      {
+        "name": "Pour 2",
+        "water": "25g",
+        "start": 120,
+        "end": 180
+      },
+      {
+        "name": "Drain",
+        "start": 180,
+        "end": 300
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 20,
+    "tool": "PHIN",
+    "preference": "LIGHT / FRUITY",
+    "coffee": {
+      "name": "ETHIOPIA YIRGACHEFFE G2",
+      "origin": "Ethiopia",
+      "notes": [
+        "Floral",
+        "Citrus",
+        "Tea-like"
+      ]
+    },
+    "brewSpecs": {
+      "ratio": "1:5",
+      "dose": "25g",
+      "water": "125g",
+      "temperature": 96,
+      "grind": "Medium",
+      "waterPPM": "55-60",
+      "brewTime": "4:30-5:00 min"
+    },
+    "brewSteps": [
+      {
+        "name": "Bloom",
+        "water": "50g",
+        "start": 0,
+        "end": 60
+      },
+      {
+        "name": "Pour 1",
+        "water": "50g",
+        "start": 60,
+        "end": 120
+      },
+      {
+        "name": "Pour 2",
+        "water": "25g",
+        "start": 120,
+        "end": 180
+      },
+      {
+        "name": "Drain",
+        "start": 180,
+        "end": 300
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 21,
+    "tool": "PHIN",
+    "preference": "BALANCE",
+    "coffee": {
+      "name": "LÂM ĐỒNG ARABICA",
+      "origin": "Vietnam",
+      "notes": [
+        "Chocolate",
+        "Nutty",
+        "Sweet"
+      ]
+    },
+    "brewSpecs": {
+      "ratio": "1:5",
+      "dose": "25g",
+      "water": "125g",
+      "temperature": 96,
+      "grind": "Medium",
+      "waterPPM": "55-60",
+      "brewTime": "4:30-5:00 min"
+    },
+    "brewSteps": [
+      {
+        "name": "Bloom",
+        "water": "50g",
+        "start": 0,
+        "end": 60
+      },
+      {
+        "name": "Pour 1",
+        "water": "50g",
+        "start": 60,
+        "end": 120
+      },
+      {
+        "name": "Pour 2",
+        "water": "25g",
+        "start": 120,
+        "end": 180
+      },
+      {
+        "name": "Drain",
+        "start": 180,
+        "end": 300
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 22,
+    "tool": "PHIN",
+    "preference": "BALANCE",
+    "coffee": {
+      "name": "COLOMBIA SUPREMO",
+      "origin": "Colombia",
+      "notes": [
+        "Caramel",
+        "Balanced",
+        "Smooth"
+      ]
+    },
+    "brewSpecs": {
+      "ratio": "1:5",
+      "dose": "25g",
+      "water": "125g",
+      "temperature": 96,
+      "grind": "Medium",
+      "waterPPM": "55-60",
+      "brewTime": "4:30-5:00 min"
+    },
+    "brewSteps": [
+      {
+        "name": "Bloom",
+        "water": "50g",
+        "start": 0,
+        "end": 60
+      },
+      {
+        "name": "Pour 1",
+        "water": "50g",
+        "start": 60,
+        "end": 120
+      },
+      {
+        "name": "Pour 2",
+        "water": "25g",
+        "start": 120,
+        "end": 180
+      },
+      {
+        "name": "Drain",
+        "start": 180,
+        "end": 300
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 23,
+    "tool": "PHIN",
+    "preference": "BALANCE",
+    "coffee": {
+      "name": "PERU G1",
+      "origin": "Peru",
+      "notes": [
+        "Balanced",
+        "Sweet",
+        "Clean"
+      ]
+    },
+    "brewSpecs": {
+      "ratio": "1:5",
+      "dose": "25g",
+      "water": "125g",
+      "temperature": 96,
+      "grind": "Medium",
+      "waterPPM": "55-60",
+      "brewTime": "4:30-5:00 min"
+    },
+    "brewSteps": [
+      {
+        "name": "Bloom",
+        "water": "50g",
+        "start": 0,
+        "end": 60
+      },
+      {
+        "name": "Pour 1",
+        "water": "50g",
+        "start": 60,
+        "end": 120
+      },
+      {
+        "name": "Pour 2",
+        "water": "25g",
+        "start": 120,
+        "end": 180
+      },
+      {
+        "name": "Drain",
+        "start": 180,
+        "end": 300
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 24,
+    "tool": "PHIN",
+    "preference": "BALANCE",
+    "coffee": {
+      "name": "BRAZIL",
+      "origin": "Brazil",
+      "notes": [
+        "Nutty",
+        "Chocolate",
+        "Smooth Body"
+      ]
+    },
+    "brewSpecs": {
+      "ratio": "1:5",
+      "dose": "25g",
+      "water": "125g",
+      "temperature": 96,
+      "grind": "Medium",
+      "waterPPM": "55-60",
+      "brewTime": "4:30-5:00 min"
+    },
+    "brewSteps": [
+      {
+        "name": "Bloom",
+        "water": "50g",
+        "start": 0,
+        "end": 60
+      },
+      {
+        "name": "Pour 1",
+        "water": "50g",
+        "start": 60,
+        "end": 120
+      },
+      {
+        "name": "Pour 2",
+        "water": "25g",
+        "start": 120,
+        "end": 180
+      },
+      {
+        "name": "Drain",
+        "start": 180,
+        "end": 300
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 25,
+    "tool": "PHIN",
+    "preference": "BALANCE",
+    "coffee": {
+      "name": "BIRDY'S TALK",
+      "origin": "Vietnam",
+      "notes": [
+        "Balanced",
+        "Sweet",
+        "Smooth"
+      ]
+    },
+    "brewSpecs": {
+      "ratio": "1:5",
+      "dose": "25g",
+      "water": "125g",
+      "temperature": 96,
+      "grind": "Medium",
+      "waterPPM": "55-60",
+      "brewTime": "4:30-5:00 min"
+    },
+    "brewSteps": [
+      {
+        "name": "Bloom",
+        "water": "50g",
+        "start": 0,
+        "end": 60
+      },
+      {
+        "name": "Pour 1",
+        "water": "50g",
+        "start": 60,
+        "end": 120
+      },
+      {
+        "name": "Pour 2",
+        "water": "25g",
+        "start": 120,
+        "end": 180
+      },
+      {
+        "name": "Drain",
+        "start": 180,
+        "end": 300
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 26,
+    "tool": "PHIN",
+    "preference": "BALANCE",
+    "coffee": {
+      "name": "CROISSANT BLEND",
+      "origin": "Vietnam",
+      "notes": [
+        "Balanced",
+        "Buttery",
+        "Smooth"
+      ]
+    },
+    "brewSpecs": {
+      "ratio": "1:5",
+      "dose": "25g",
+      "water": "125g",
+      "temperature": 96,
+      "grind": "Medium",
+      "waterPPM": "55-60",
+      "brewTime": "4:30-5:00 min"
+    },
+    "brewSteps": [
+      {
+        "name": "Bloom",
+        "water": "50g",
+        "start": 0,
+        "end": 60
+      },
+      {
+        "name": "Pour 1",
+        "water": "50g",
+        "start": 60,
+        "end": 120
+      },
+      {
+        "name": "Pour 2",
+        "water": "25g",
+        "start": 120,
+        "end": 180
+      },
+      {
+        "name": "Drain",
+        "start": 180,
+        "end": 300
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 27,
+    "tool": "PHIN",
+    "preference": "STRONG",
+    "coffee": {
+      "name": "DEEP BLUE BLEND",
+      "origin": "Vietnam",
+      "notes": [
+        "Strong",
+        "Dark",
+        "Intense"
+      ]
+    },
+    "brewSpecs": {
+      "ratio": "1:5",
+      "dose": "25g",
+      "water": "125g",
+      "temperature": 96,
+      "grind": "Medium",
+      "waterPPM": "55-60",
+      "brewTime": "4:30-5:00 min"
+    },
+    "brewSteps": [
+      {
+        "name": "Bloom",
+        "water": "50g",
+        "start": 0,
+        "end": 60
+      },
+      {
+        "name": "Pour 1",
+        "water": "50g",
+        "start": 60,
+        "end": 120
+      },
+      {
+        "name": "Pour 2",
+        "water": "25g",
+        "start": 120,
+        "end": 180
+      },
+      {
+        "name": "Drain",
+        "start": 180,
+        "end": 300
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 28,
+    "tool": "PHIN",
+    "preference": "STRONG",
+    "coffee": {
+      "name": "SAIGON 1980S",
+      "origin": "Vietnam",
+      "notes": [
+        "Bold",
+        "Roasty",
+        "Classic Vietnamese"
+      ]
+    },
+    "brewSpecs": {
+      "ratio": "1:5",
+      "dose": "25g",
+      "water": "125g",
+      "temperature": 96,
+      "grind": "Medium",
+      "waterPPM": "55-60",
+      "brewTime": "4:30-5:00 min"
+    },
+    "brewSteps": [
+      {
+        "name": "Bloom",
+        "water": "50g",
+        "start": 0,
+        "end": 60
+      },
+      {
+        "name": "Pour 1",
+        "water": "50g",
+        "start": 60,
+        "end": 120
+      },
+      {
+        "name": "Pour 2",
+        "water": "25g",
+        "start": 120,
+        "end": 180
+      },
+      {
+        "name": "Drain",
+        "start": 180,
+        "end": 300
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 29,
+    "tool": "PHIN",
+    "preference": "STRONG",
+    "coffee": {
+      "name": "ROBUSTA HONEY",
+      "origin": "Vietnam",
+      "notes": [
+        "Strong",
+        "Honey",
+        "Heavy Body"
+      ]
+    },
+    "brewSpecs": {
+      "ratio": "1:5",
+      "dose": "25g",
+      "water": "125g",
+      "temperature": 96,
+      "grind": "Medium",
+      "waterPPM": "55-60",
+      "brewTime": "4:30-5:00 min"
+    },
+    "brewSteps": [
+      {
+        "name": "Bloom",
+        "water": "50g",
+        "start": 0,
+        "end": 60
+      },
+      {
+        "name": "Pour 1",
+        "water": "50g",
+        "start": 60,
+        "end": 120
+      },
+      {
+        "name": "Pour 2",
+        "water": "25g",
+        "start": 120,
+        "end": 180
+      },
+      {
+        "name": "Drain",
+        "start": 180,
+        "end": 300
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 30,
+    "tool": "PHIN",
+    "preference": "STRONG",
+    "coffee": {
+      "name": "ROBUSTA 82",
+      "origin": "Vietnam",
+      "notes": [
+        "Strong",
+        "Bitter",
+        "Bold"
+      ]
+    },
+    "brewSpecs": {
+      "ratio": "1:5",
+      "dose": "25g",
+      "water": "125g",
+      "temperature": 96,
+      "grind": "Medium",
+      "waterPPM": "55-60",
+      "brewTime": "4:30-5:00 min"
+    },
+    "brewSteps": [
+      {
+        "name": "Bloom",
+        "water": "50g",
+        "start": 0,
+        "end": 60
+      },
+      {
+        "name": "Pour 1",
+        "water": "50g",
+        "start": 60,
+        "end": 120
+      },
+      {
+        "name": "Pour 2",
+        "water": "25g",
+        "start": 120,
+        "end": 180
+      },
+      {
+        "name": "Drain",
+        "start": 180,
+        "end": 300
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 31,
+    "tool": "PHIN",
+    "preference": "STRONG",
+    "coffee": {
+      "name": "ROBUSTA TR",
+      "origin": "Vietnam",
+      "notes": [
+        "Strong",
+        "Intense",
+        "Dark Roast"
+      ]
+    },
+    "brewSpecs": {
+      "ratio": "1:5",
+      "dose": "25g",
+      "water": "125g",
+      "temperature": 96,
+      "grind": "Medium",
+      "waterPPM": "55-60",
+      "brewTime": "4:30-5:00 min"
+    },
+    "brewSteps": [
+      {
+        "name": "Bloom",
+        "water": "50g",
+        "start": 0,
+        "end": 60
+      },
+      {
+        "name": "Pour 1",
+        "water": "50g",
+        "start": 60,
+        "end": 120
+      },
+      {
+        "name": "Pour 2",
+        "water": "25g",
+        "start": 120,
+        "end": 180
+      },
+      {
+        "name": "Drain",
+        "start": 180,
+        "end": 300
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 37,
+    "tool": "COLDBREW",
+    "preference": "LIGHT / FRUITY",
+    "coffee": {
+      "name": "BBB",
+      "origin": "Vietnam",
+      "notes": [
+        "Light Roast",
+        "Fruity",
+        "Bright"
+      ]
+    },
+    "brewSpecs": {
+      "ratio": "1:10",
+      "bloomTemp": 90,
+      "coldWaterTemp": 10,
+      "grind": "Medium",
+      "waterPPM": "55-60",
+      "brewTime": "24 hrs"
+    },
+    "brewSteps": [
+      {
+        "name": "Bloom",
+        "ratio": "1:2",
+        "temp": "90°C",
+        "start": 0,
+        "end": 60
+      },
+      {
+        "name": "Pour Cold Water",
+        "parts": "8 parts",
+        "temp": "10°C",
+        "start": 60,
+        "end": 120
+      },
+      {
+        "name": "Steep",
+        "start": 120,
+        "end": 86400,
+        "passive": true,
+        "passiveLabel": "Steep 24 hours"
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 38,
+    "tool": "COLDBREW",
+    "preference": "LIGHT / FRUITY",
+    "coffee": {
+      "name": "OVER CUCKOO NEST",
+      "origin": "Vietnam",
+      "notes": [
+        "Light Roast",
+        "Fruity",
+        "Bright"
+      ]
+    },
+    "brewSpecs": {
+      "ratio": "1:10",
+      "bloomTemp": 90,
+      "coldWaterTemp": 10,
+      "grind": "Medium",
+      "waterPPM": "55-60",
+      "brewTime": "24 hrs"
+    },
+    "brewSteps": [
+      {
+        "name": "Bloom",
+        "ratio": "1:2",
+        "temp": "90°C",
+        "start": 0,
+        "end": 60
+      },
+      {
+        "name": "Pour Cold Water",
+        "parts": "8 parts",
+        "temp": "10°C",
+        "start": 60,
+        "end": 120
+      },
+      {
+        "name": "Steep",
+        "start": 120,
+        "end": 86400,
+        "passive": true,
+        "passiveLabel": "Steep 24 hours"
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 39,
+    "tool": "COLDBREW",
+    "preference": "LIGHT / FRUITY",
+    "coffee": {
+      "name": "FRUITY BLEND",
+      "origin": "Vietnam",
+      "notes": [
+        "Light Roast",
+        "Fruity",
+        "Bright"
+      ]
+    },
+    "brewSpecs": {
+      "ratio": "1:10",
+      "bloomTemp": 90,
+      "coldWaterTemp": 10,
+      "grind": "Medium",
+      "waterPPM": "55-60",
+      "brewTime": "24 hrs"
+    },
+    "brewSteps": [
+      {
+        "name": "Bloom",
+        "ratio": "1:2",
+        "temp": "90°C",
+        "start": 0,
+        "end": 60
+      },
+      {
+        "name": "Pour Cold Water",
+        "parts": "8 parts",
+        "temp": "10°C",
+        "start": 60,
+        "end": 120
+      },
+      {
+        "name": "Steep",
+        "start": 120,
+        "end": 86400,
+        "passive": true,
+        "passiveLabel": "Steep 24 hours"
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 40,
+    "tool": "COLDBREW",
+    "preference": "LIGHT / FRUITY",
+    "coffee": {
+      "name": "SINGLE ORIGIN",
+      "origin": "Various",
+      "notes": [
+        "Light Roast",
+        "Fruity",
+        "Bright"
+      ]
+    },
+    "brewSpecs": {
+      "ratio": "1:10",
+      "bloomTemp": 90,
+      "coldWaterTemp": 10,
+      "grind": "Medium",
+      "waterPPM": "55-60",
+      "brewTime": "24 hrs"
+    },
+    "brewSteps": [
+      {
+        "name": "Bloom",
+        "ratio": "1:2",
+        "temp": "90°C",
+        "start": 0,
+        "end": 60
+      },
+      {
+        "name": "Pour Cold Water",
+        "parts": "8 parts",
+        "temp": "10°C",
+        "start": 60,
+        "end": 120
+      },
+      {
+        "name": "Steep",
+        "start": 120,
+        "end": 86400,
+        "passive": true,
+        "passiveLabel": "Steep 24 hours"
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 41,
+    "tool": "COLDBREW",
+    "preference": "BALANCE",
+    "coffee": {
+      "name": "FRUITY BLEND",
+      "origin": "Vietnam",
+      "notes": [
+        "Balanced",
+        "Sweet",
+        "Smooth"
+      ]
+    },
+    "brewSpecs": {
+      "ratio": "1:10",
+      "bloomTemp": 90,
+      "coldWaterTemp": 10,
+      "grind": "Medium",
+      "waterPPM": "55-60",
+      "brewTime": "24 hrs"
+    },
+    "brewSteps": [
+      {
+        "name": "Bloom",
+        "ratio": "1:2",
+        "temp": "90°C",
+        "start": 0,
+        "end": 60
+      },
+      {
+        "name": "Pour Cold Water",
+        "parts": "8 parts",
+        "temp": "10°C",
+        "start": 60,
+        "end": 120
+      },
+      {
+        "name": "Steep",
+        "start": 120,
+        "end": 86400,
+        "passive": true,
+        "passiveLabel": "Steep 24 hours"
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 42,
+    "tool": "COLDBREW",
+    "preference": "BALANCE",
+    "coffee": {
+      "name": "SHAKISO",
+      "origin": "Ethiopia",
+      "notes": [
+        "Fruity",
+        "Floral",
+        "Bright Acidity"
+      ]
+    },
+    "brewSpecs": {
+      "ratio": "1:10",
+      "bloomTemp": 90,
+      "coldWaterTemp": 10,
+      "grind": "Medium",
+      "waterPPM": "55-60",
+      "brewTime": "24 hrs"
+    },
+    "brewSteps": [
+      {
+        "name": "Bloom",
+        "ratio": "1:2",
+        "temp": "90°C",
+        "start": 0,
+        "end": 60
+      },
+      {
+        "name": "Pour Cold Water",
+        "parts": "8 parts",
+        "temp": "10°C",
+        "start": 60,
+        "end": 120
+      },
+      {
+        "name": "Steep",
+        "start": 120,
+        "end": 86400,
+        "passive": true,
+        "passiveLabel": "Steep 24 hours"
+      }
+    ],
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser."
+  },
+  {
+    "id": 43,
+    "tool": "FILTER",
+    "preference": "LIGHT / FRUITY",
+    "coffee": {
+      "name": "ETHIOPIA HEIRLOOM G1 - WASHED",
+      "origin": "ETHIOPIA - SIDAMA ABERGONA",
+      "notes": [
+        "MANDARIN",
+        "LYCHEE",
+        "BERRY"
+      ]
+    },
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser.",
+    "brewSpecs": {
+      "tools": "SOLO DRIPPER",
+      "ratio": "1-15 (15GR - 225GR)",
+      "grind": "15 ON EK43 -  25 CLICKS ON COMANDANTE",
+      "temperature": 95,
+      "waterPPM": "55 - 60 PPM"
+    },
+    "brewSteps": [
+      {
+        "name": "BLOOM",
+        "water": "45GR",
+        "start": 0,
+        "end": 30
+      },
+      {
+        "name": "POUR TO",
+        "water": "120GR",
+        "start": 30,
+        "end": 70
+      },
+      {
+        "name": "POUR TO",
+        "water": "180GR",
+        "start": 70,
+        "end": 110
+      },
+      {
+        "name": "POUR TO",
+        "water": "225GR",
+        "start": 110,
+        "end": 140
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "tool": "FILTER",
+    "preference": "LIGHT / FRUITY",
+    "coffee": {
+      "name": "ETHIOPIA X SERIES - INFINITY 74158 - WASHED - DARK ROOM DRYING",
+      "origin": "ETHIOPIA - SIDAMA - BENSA - ALO FARM",
+      "notes": [
+        "GRAPE",
+        "PEACH",
+        "ORANGE"
+      ]
+    },
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser.",
+    "brewSpecs": {
+      "tools": "SOLO DRIPPER",
+      "ratio": "1-16 (15GR - 240GR)",
+      "grind": "14 ON EK43 - 26 CLICKS ON COMANDANTE",
+      "temperature": 95,
+      "waterPPM": "55 - 60 PPM"
+    },
+    "brewSteps": [
+      {
+        "name": "BLOOM",
+        "water": "45GR",
+        "start": 0,
+        "end": 30
+      },
+      {
+        "name": "POUR TO",
+        "water": "120GR",
+        "start": 30,
+        "end": 75
+      },
+      {
+        "name": "POUR TO",
+        "water": "180GR",
+        "start": 75,
+        "end": 105
+      },
+      {
+        "name": "POUR TO",
+        "water": "240GR",
+        "start": 105,
+        "end": 150
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "tool": "FILTER",
+    "preference": "LIGHT / FRUITY",
+    "coffee": {
+      "name": "ETHIOPIA X SERIES - ASCEND 74158 - NATURAL - DARK ROOM DRYING",
+      "origin": "ETHIOPIA - SIDAMA - BENSA - ALO FARM",
+      "notes": [
+        "MANGO",
+        "COFFEE BLOSSOM",
+        "PEACH"
+      ]
+    },
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser.",
+    "brewSpecs": {
+      "tools": "SOLO DRIPPER",
+      "ratio": "1-16 (15GR - 240GR)",
+      "grind": "14 ON EK43 - 26 CLICKS ON COMANDANTE",
+      "temperature": 95,
+      "waterPPM": "55 - 60 PPM"
+    },
+    "brewSteps": [
+      {
+        "name": "BLOOM",
+        "water": "45GR",
+        "start": 0,
+        "end": 30
+      },
+      {
+        "name": "POUR TO",
+        "water": "120GR",
+        "start": 30,
+        "end": 75
+      },
+      {
+        "name": "POUR TO",
+        "water": "180GR",
+        "start": 75,
+        "end": 105
+      },
+      {
+        "name": "POUR TO",
+        "water": "240GR",
+        "start": 105,
+        "end": 150
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "tool": "FILTER",
+    "preference": "LIGHT / FRUITY",
+    "coffee": {
+      "name": "ETHIOPIA X SERIES - DIVINE 74158 - ANAEROBIC WASHED - DARK ROOM DRYING",
+      "origin": "ETHIOPIA - SIDAMA - BENSA - ALO FARM",
+      "notes": [
+        "GREEN APPLE",
+        "ORANGE"
+      ]
+    },
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser.",
+    "brewSpecs": {
+      "tools": "SOLO DRIPPER",
+      "ratio": "1-16 (15GR - 240GR)",
+      "grind": "14 ON EK43 - 26 CLICKS ON COMANDANTE",
+      "temperature": 95,
+      "waterPPM": "55 - 60 PPM"
+    },
+    "brewSteps": [
+      {
+        "name": "BLOOM",
+        "water": "45GR",
+        "start": 0,
+        "end": 30
+      },
+      {
+        "name": "POUR TO",
+        "water": "120GR",
+        "start": 30,
+        "end": 75
+      },
+      {
+        "name": "POUR TO",
+        "water": "180GR",
+        "start": 75,
+        "end": 105
+      },
+      {
+        "name": "POUR TO",
+        "water": "240GR",
+        "start": 105,
+        "end": 150
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "tool": "FILTER",
+    "preference": "LIGHT / FRUITY",
+    "coffee": {
+      "name": "LANGBIANG PROJECT CATIMOR - ANAEROBIC NATURAL",
+      "origin": "VIETNAM - LANGBIANG",
+      "notes": [
+        "TROPICAL FRUIT",
+        "KUMQUAT",
+        "BLACK TEA"
+      ]
+    },
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser.",
+    "brewSpecs": {
+      "tools": "SOLO DRIPPER",
+      "ratio": "1-15 (15GR - 225GR)",
+      "grind": "10 ON EK43 - 19 CLICKS ON COMANDANTE",
+      "temperature": 94,
+      "waterPPM": "55 - 60 PPM"
+    },
+    "brewSteps": [
+      {
+        "name": "BLOOM",
+        "water": "45GR",
+        "start": 0,
+        "end": 30
+      },
+      {
+        "name": "POUR TO",
+        "water": "105GR",
+        "start": 30,
+        "end": 75
+      },
+      {
+        "name": "POUR TO",
+        "water": "180GR",
+        "start": 75,
+        "end": 105
+      },
+      {
+        "name": "POUR TO",
+        "water": "225GR",
+        "start": 105,
+        "end": 150
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "tool": "FILTER",
+    "preference": "LIGHT / FRUITY",
+    "coffee": {
+      "name": "LAOS GESHA - WASHED",
+      "origin": "LAOS - PAKSONG",
+      "notes": [
+        "JASMINE",
+        "EARLGREY TEA"
+      ]
+    },
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser.",
+    "brewSpecs": {
+      "tools": "SOLO DRIPPER",
+      "ratio": "1-15 (15GR - 225GR)",
+      "grind": "13.5 ON EK43 - 23 CLICKS ON COMANDANTE",
+      "temperature": 94,
+      "waterPPM": "55 - 60 PPM"
+    },
+    "brewSteps": [
+      {
+        "name": "BLOOM",
+        "water": "45GR",
+        "start": 0,
+        "end": 30
+      },
+      {
+        "name": "POUR TO",
+        "water": "120GR",
+        "start": 30,
+        "end": 75
+      },
+      {
+        "name": "POUR TO",
+        "water": "180GR",
+        "start": 75,
+        "end": 105
+      },
+      {
+        "name": "POUR TO",
+        "water": "225GR",
+        "start": 105,
+        "end": 150
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "tool": "FILTER",
+    "preference": "LIGHT / FRUITY",
+    "coffee": {
+      "name": "LAOS JAVA - WASHED",
+      "origin": "LAOS - PAKSONG",
+      "notes": [
+        "WHITE FLOWER",
+        "LEMONADE",
+        "BLACK TEA"
+      ]
+    },
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser.",
+    "brewSpecs": {
+      "tools": "SOLO DRIPPER",
+      "ratio": "1-15 (15GR - 225GR)",
+      "grind": "13.5 ON EK43 - 23 CLICKS ON COMANDANTE",
+      "temperature": 94,
+      "waterPPM": "55 - 60 PPM"
+    },
+    "brewSteps": [
+      {
+        "name": "BLOOM",
+        "water": "45GR",
+        "start": 0,
+        "end": 30
+      },
+      {
+        "name": "POUR TO",
+        "water": "120GR",
+        "start": 30,
+        "end": 75
+      },
+      {
+        "name": "POUR TO",
+        "water": "180GR",
+        "start": 75,
+        "end": 105
+      },
+      {
+        "name": "POUR TO",
+        "water": "225GR",
+        "start": 105,
+        "end": 150
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "tool": "FILTER",
+    "preference": "LIGHT / FRUITY",
+    "coffee": {
+      "name": "PERU GESHA - WASHED",
+      "origin": "PERU - CAJAMARCA",
+      "notes": [
+        "JASMINE",
+        "LEMON",
+        "HONEY"
+      ]
+    },
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser.",
+    "brewSpecs": {
+      "tools": "SOLO DRIPPER",
+      "ratio": "1-16 (15GR - 240GR)",
+      "grind": "14 ON EK43 - 26 CLICKS ON COMANDANTE",
+      "temperature": 96,
+      "waterPPM": "55 - 60 PPM"
+    },
+    "brewSteps": [
+      {
+        "name": "BLOOM",
+        "water": "45GR",
+        "start": 0,
+        "end": 30
+      },
+      {
+        "name": "POUR TO",
+        "water": "120GR",
+        "start": 30,
+        "end": 75
+      },
+      {
+        "name": "POUR TO",
+        "water": "180GR",
+        "start": 75,
+        "end": 105
+      },
+      {
+        "name": "POUR TO",
+        "water": "240GR",
+        "start": 105,
+        "end": 150
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "tool": "FILTER",
+    "preference": "LIGHT / FRUITY",
+    "coffee": {
+      "name": "NATURE'S GIFT CATIMOR - CM WASHED",
+      "origin": "VIETNAM - DUNGKNO",
+      "notes": [
+        "TROPICAL FRUIT",
+        "KUMQUAT",
+        "APPLE"
+      ]
+    },
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser.",
+    "brewSpecs": {
+      "tools": "SOLO DRIPPER",
+      "ratio": "1-15 (15GR - 225GR)",
+      "grind": "10.5 ON EK43 - 20 CLICKS ON COMANDANTE",
+      "temperature": 94,
+      "waterPPM": "55 - 60 PPM"
+    },
+    "brewSteps": [
+      {
+        "name": "BLOOM",
+        "water": "45GR",
+        "start": 0,
+        "end": 30
+      },
+      {
+        "name": "POUR TO",
+        "water": "105GR",
+        "start": 30,
+        "end": 75
+      },
+      {
+        "name": "POUR TO",
+        "water": "180GR",
+        "start": 75,
+        "end": 105
+      },
+      {
+        "name": "POUR TO",
+        "water": "225GR",
+        "start": 105,
+        "end": 150
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "tool": "FILTER",
+    "preference": "LIGHT / FRUITY",
+    "coffee": {
+      "name": "MADAME HƯƠNG LIBERICA - 200HR ANAEROBIC NATURAL",
+      "origin": "VIETNAM - QUANG TRI",
+      "notes": [
+        "UMAMI",
+        "JACKFRUIT",
+        "SUGARCANE",
+        "HONEY"
+      ]
+    },
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser.",
+    "brewSpecs": {
+      "tools": "SOLO DRIPPER",
+      "ratio": "1-15 (15GR - 225GR)",
+      "grind": "5.5 ON EK43 - 16 CLICKS ON COMANDANTE",
+      "temperature": 99,
+      "waterPPM": "55 - 60 PPM"
+    },
+    "brewSteps": [
+      {
+        "name": "BLOOM",
+        "water": "45GR",
+        "start": 0,
+        "end": 30
+      },
+      {
+        "name": "POUR TO",
+        "water": "105GR",
+        "start": 30,
+        "end": 75
+      },
+      {
+        "name": "POUR TO",
+        "water": "180GR",
+        "start": 75,
+        "end": 105
+      },
+      {
+        "name": "POUR TO",
+        "water": "225GR",
+        "start": 105,
+        "end": 150
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "tool": "FILTER",
+    "preference": "LIGHT / FRUITY",
+    "coffee": {
+      "name": "HOÀNG LUẬN LIBERICA - NATURAL",
+      "origin": "VIETNAM - QUANG TRI",
+      "notes": [
+        "UMAMI",
+        "JACKFRUIT",
+        "SPICY"
+      ]
+    },
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser.",
+    "brewSpecs": {
+      "tools": "SOLO DRIPPER",
+      "ratio": "1-15 (15GR - 225GR)",
+      "grind": "5.5 ON EK43 - 16 CLICKS ON COMANDANTE",
+      "temperature": 99,
+      "waterPPM": "55 - 60 PPM"
+    },
+    "brewSteps": [
+      {
+        "name": "BLOOM",
+        "water": "45GR",
+        "start": 0,
+        "end": 30
+      },
+      {
+        "name": "POUR TO",
+        "water": "105GR",
+        "start": 30,
+        "end": 75
+      },
+      {
+        "name": "POUR TO",
+        "water": "180GR",
+        "start": 75,
+        "end": 105
+      },
+      {
+        "name": "POUR TO",
+        "water": "225GR",
+        "start": 105,
+        "end": 150
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "tool": "FILTER",
+    "preference": "LIGHT / FRUITY",
+    "coffee": {
+      "name": "LANGBIANG PROJECT CATIMOR (SEPICAL) - ANAEROBIC NATURAL - SACCHAROMYCES CEREVISIAE YEAST",
+      "origin": "VIETNAM - LANGBIANG",
+      "notes": [
+        "CHERRY",
+        "WINEY",
+        "COCOA NIBS"
+      ]
+    },
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser.",
+    "brewSpecs": {
+      "tools": "SOLO DRIPPER",
+      "ratio": "1-15 (15GR - 225GR)",
+      "grind": "10.5 ON EK43 - 20 CLICKS ON COMANDANTE",
+      "temperature": 96,
+      "waterPPM": "55 - 60 PPM"
+    },
+    "brewSteps": [
+      {
+        "name": "BLOOM",
+        "water": "45GR",
+        "start": 0,
+        "end": 30
+      },
+      {
+        "name": "POUR TO",
+        "water": "105GR",
+        "start": 30,
+        "end": 75
+      },
+      {
+        "name": "POUR TO",
+        "water": "180GR",
+        "start": 75,
+        "end": 120
+      },
+      {
+        "name": "POUR TO",
+        "water": "225GR",
+        "start": 120,
+        "end": 150
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "tool": "FILTER",
+    "preference": "LIGHT / FRUITY",
+    "coffee": {
+      "name": "NATURE'S GIFT CATIMOR - CO.FERMENTATION",
+      "origin": "VIETNAM - DUNGKNO",
+      "notes": [
+        "FRUITY",
+        "LEMON",
+        "BLACK TEA"
+      ]
+    },
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser.",
+    "brewSpecs": {
+      "tools": "SOLO DRIPPER",
+      "ratio": "1-15 (15GR - 225GR)",
+      "grind": "12 ON EK43 - 21 CLICKS ON COMANDANTE",
+      "temperature": 94,
+      "waterPPM": "55 - 60 PPM"
+    },
+    "brewSteps": [
+      {
+        "name": "BLOOM",
+        "water": "45GR",
+        "start": 0,
+        "end": 30
+      },
+      {
+        "name": "POUR TO",
+        "water": "105GR",
+        "start": 30,
+        "end": 75
+      },
+      {
+        "name": "POUR TO",
+        "water": "180GR",
+        "start": 75,
+        "end": 105
+      },
+      {
+        "name": "POUR TO",
+        "water": "225GR",
+        "start": 105,
+        "end": 150
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "tool": "FILTER",
+    "preference": "LIGHT / FRUITY",
+    "coffee": {
+      "name": "NATURE'S GIFT CATIMOR - CO.FERMENTATION WASHED / DARK ROAST",
+      "origin": "VIETNAM - DUNGKNO",
+      "notes": [
+        "DRIED FRUIT",
+        "SUGAR BROWNING"
+      ]
+    },
+    "disclaimer": "This recipe is a starting point. If the brew runs too fast and tastes weak, grind finer. If it runs too slow and tastes harsh, grind coarser.",
+    "brewSpecs": {
+      "tools": "SOLO DRIPPER",
+      "ratio": "1-13 (15GR - 225GR)",
+      "grind": "11.5 ON EK43 - 19 CLICKS ON COMANDANTE",
+      "temperature": 90,
+      "waterPPM": "55 - 60 PPM"
+    },
+    "brewSteps": [
+      {
+        "name": "BLOOM",
+        "water": "45GR",
+        "start": 0,
+        "end": 30
+      },
+      {
+        "name": "POUR TO",
+        "water": "105GR",
+        "start": 30,
+        "end": 75
+      },
+      {
+        "name": "POUR TO",
+        "water": "150GR",
+        "start": 75,
+        "end": 105
+      },
+      {
+        "name": "POUR TO",
+        "water": "195GR",
+        "start": 105,
+        "end": 135
+      }
+    ]
+  }
+]
